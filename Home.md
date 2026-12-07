@@ -14,6 +14,7 @@ Have a squiz inside your tapes. LTO Squiz is an open-source Windows tray applica
 - [Connection settings and uploads](Connection-Settings-and-Uploads)
 - [Callback integrations](Callback-Integrations)
 - [Troubleshooting](Troubleshooting)
+- [Request a bug fix or enhancement](Bug-Reports-and-Enhancements)
 - [Privacy and security](Privacy-and-Security)
 
 This guide describes version 1.0.1. See the [releases](https://github.com/gazillabyte/lto-squiz/releases) for downloads and the [source repository](https://github.com/gazillabyte/lto-squiz) for development documentation.
