@@ -18,6 +18,8 @@ Both clients use the same `libsquiz` decoder, recognize supported LTFS and Squiz
 3. Read [reports and saved-file viewing](Reports-and-JSON).
 4. Review [optional CM updates](Squiz-CM-Updates) before enabling them.
 
+Looking for the Windows package? Follow the [MSIX download and checksum instructions](Getting-Started#download-the-windows-msix-package). The published MSIX is unsigned; the guide explains signing requirements and the portable ZIP alternative.
+
 ## More help
 
 - [Readers and setup](Readers-and-Setup)
